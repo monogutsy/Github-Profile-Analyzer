@@ -26,14 +26,6 @@ This project was built to solve a simple problem: the standard GitHub profile is
 - Theme switching with persistent preference storage
 - Clean skeleton states for asynchronous network requests
 
-## Screenshots
-
-### Desktop
-
-![Desktop Screenshot](./public/index.html)
-
-*Note: Replace with real screenshots of the active dashboard in production.*
-
 ## Tech Stack
 
 | Technology | Purpose |
